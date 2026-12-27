@@ -701,6 +701,11 @@ footer {
 .ny-card h3 { font-family: 'Cinzel', serif; font-weight: 400; font-size: 1.25rem; line-height: 1.35; color: var(--cream); margin-bottom: 0.4rem; }
 .ny-price { color: var(--dawn); font-size: 1.15rem; margin-bottom: 0.7rem; }
 .ny-card p { font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.2rem; }
+.ny-card .ny-sale-tag { align-self: flex-start; background: var(--dawn); color: #1a1408; font-family: 'Cinzel', serif; font-weight: 500; font-size: 0.85rem; line-height: 1.4; padding: 0.35rem 0.75rem; margin: 0.4rem 0 0.7rem; }
+.ny-sale-price { font-size: 1.2rem; line-height: 1.1; color: var(--cream); }
+.ny-sale-price s { color: var(--muted); font-size: 1.5rem; margin-right: 0.3rem; }
+.ny-sale-price strong { color: var(--dawn); font-size: 3rem; font-weight: 600; margin-right: 0.3rem; }
+.ny-card .ny-sale-note { font-size: 1rem; line-height: 1.4; color: var(--gold-light); margin: 0.4rem 0 1rem; }
 .ny-card .btn { margin: auto 0 0; text-align: center; padding: 0.9rem 1rem; }
 .ny-class { padding: 2.2rem; margin-bottom: 1.6rem; border: 1px solid var(--gold); background: linear-gradient(120deg, rgba(42,40,80,0.75), rgba(18,48,47,0.6)); }
 .ny-class h3, .ny-panel h3 { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-weight: 400; font-size: 2rem; line-height: 1.15; color: var(--gold-light); margin-bottom: 0.6rem; }
@@ -739,8 +744,8 @@ footer {
 <!-- ANNOUNCEMENT TICKER: to change announcements, edit the lines in BOTH copies below (the second copy keeps the scroll seamless) -->
 <div class="ticker" role="region" aria-label="Announcements">
   <div class="ticker-track">
-    <div><a href="#new-year" class="ticker-feature">Happy New Year · Welcome to the New Earth</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#ancestry-healing" class="ticker-feature">Ancestral Healing 2.0 · begins Sunday, January 17 · 9 AM–noon · eight-month class · $55 a month · in person or on Zoom · first 10 people get a free 30-minute private session every month</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#crystal-energy">New monthly class · Exploring Crystal Energy · Saturday, January 9 · 10–11:30 AM · $22 · beginners welcome</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#intuitive-development">Intuitive Development: Beginning Mediumship · Tuesday, January 12 · 6:30–8:30 PM · $22 · 8 spots</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#energy-tune-up">2027 Energy Tune Up · one hour · $66 through January 31</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#fresh-start-reading">2027 Fresh Start Reading · one hour · $66 through January 31</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#complete-experience">2027 Fresh Start: The Complete Experience · reading and energy session together · two hours · $111 through January 31</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#mount-shasta">Mount Shasta &amp; the Ancient Redwoods · June 4–11 · interviewing for 2 remaining spots now</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#whats-coming">Coming in 2027 · SPARK Across the World, The SPARK Crystal Guide, mini field guides, and a new Kristin Wolf website</a><span class="ticker-star" aria-hidden="true">✦</span><a href="https://kristinwolf2.substack.com/p/come-unity-village-newsletter">The January COME-Unity Village newsletter is up on Substack</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#private-shopping">Book private shopping on any open day</a><span class="ticker-star" aria-hidden="true">✦</span></div>
-    <div aria-hidden="true"><a href="#new-year" class="ticker-feature" tabindex="-1">Happy New Year · Welcome to the New Earth</a><span class="ticker-star">✦</span><a href="#ancestry-healing" class="ticker-feature" tabindex="-1">Ancestral Healing 2.0 · begins Sunday, January 17 · 9 AM–noon · eight-month class · $55 a month · in person or on Zoom · first 10 people get a free 30-minute private session every month</a><span class="ticker-star">✦</span><a href="#crystal-energy" tabindex="-1">New monthly class · Exploring Crystal Energy · Saturday, January 9 · 10–11:30 AM · $22 · beginners welcome</a><span class="ticker-star">✦</span><a href="#intuitive-development" tabindex="-1">Intuitive Development: Beginning Mediumship · Tuesday, January 12 · 6:30–8:30 PM · $22 · 8 spots</a><span class="ticker-star">✦</span><a href="#energy-tune-up" tabindex="-1">2027 Energy Tune Up · one hour · $66 through January 31</a><span class="ticker-star">✦</span><a href="#fresh-start-reading" tabindex="-1">2027 Fresh Start Reading · one hour · $66 through January 31</a><span class="ticker-star">✦</span><a href="#complete-experience" tabindex="-1">2027 Fresh Start: The Complete Experience · reading and energy session together · two hours · $111 through January 31</a><span class="ticker-star">✦</span><a href="#mount-shasta" tabindex="-1">Mount Shasta &amp; the Ancient Redwoods · June 4–11 · interviewing for 2 remaining spots now</a><span class="ticker-star">✦</span><a href="#whats-coming" tabindex="-1">Coming in 2027 · SPARK Across the World, The SPARK Crystal Guide, mini field guides, and a new Kristin Wolf website</a><span class="ticker-star">✦</span><a href="https://kristinwolf2.substack.com/p/come-unity-village-newsletter" tabindex="-1">The January COME-Unity Village newsletter is up on Substack</a><span class="ticker-star">✦</span><a href="#private-shopping" tabindex="-1">Book private shopping on any open day</a><span class="ticker-star">✦</span></div>
+    <div><a href="#new-year" class="ticker-feature">Happy New Year · Welcome to the New Earth</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#ancestry-healing" class="ticker-feature">Ancestral Healing 2.0 · begins Sunday, January 17 · 9 AM–noon · eight-month class · $55 a month · in person or on Zoom · first 10 people get a free 30-minute private session every month</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#crystal-energy">New monthly class · Exploring Crystal Energy · Saturday, January 9 · 10–11:30 AM · $22 · beginners welcome</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#intuitive-development">Intuitive Development: Beginning Mediumship · Tuesday, January 12 · 6:30–8:30 PM · $22 · 8 spots</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#energy-tune-up">2027 Energy Tune Up · one hour · on sale for $66, regular price $88 · through January 31</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#fresh-start-reading">2027 Fresh Start Reading · one hour · on sale for $66, regular price $88 · through January 31</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#complete-experience">2027 Fresh Start: The Complete Experience · reading and energy session together · two hours · on sale for $111, regular price $176 · through January 31</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#mount-shasta">Mount Shasta &amp; the Ancient Redwoods · June 4–11 · interviewing for 2 remaining spots now</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#whats-coming">Coming in 2027 · SPARK Across the World, The SPARK Crystal Guide, mini field guides, and a new Kristin Wolf website</a><span class="ticker-star" aria-hidden="true">✦</span><a href="https://kristinwolf2.substack.com/p/come-unity-village-newsletter">The January COME-Unity Village newsletter is up on Substack</a><span class="ticker-star" aria-hidden="true">✦</span><a href="#private-shopping">Book private shopping on any open day</a><span class="ticker-star" aria-hidden="true">✦</span></div>
+    <div aria-hidden="true"><a href="#new-year" class="ticker-feature" tabindex="-1">Happy New Year · Welcome to the New Earth</a><span class="ticker-star">✦</span><a href="#ancestry-healing" class="ticker-feature" tabindex="-1">Ancestral Healing 2.0 · begins Sunday, January 17 · 9 AM–noon · eight-month class · $55 a month · in person or on Zoom · first 10 people get a free 30-minute private session every month</a><span class="ticker-star">✦</span><a href="#crystal-energy" tabindex="-1">New monthly class · Exploring Crystal Energy · Saturday, January 9 · 10–11:30 AM · $22 · beginners welcome</a><span class="ticker-star">✦</span><a href="#intuitive-development" tabindex="-1">Intuitive Development: Beginning Mediumship · Tuesday, January 12 · 6:30–8:30 PM · $22 · 8 spots</a><span class="ticker-star">✦</span><a href="#energy-tune-up" tabindex="-1">2027 Energy Tune Up · one hour · on sale for $66, regular price $88 · through January 31</a><span class="ticker-star">✦</span><a href="#fresh-start-reading" tabindex="-1">2027 Fresh Start Reading · one hour · on sale for $66, regular price $88 · through January 31</a><span class="ticker-star">✦</span><a href="#complete-experience" tabindex="-1">2027 Fresh Start: The Complete Experience · reading and energy session together · two hours · on sale for $111, regular price $176 · through January 31</a><span class="ticker-star">✦</span><a href="#mount-shasta" tabindex="-1">Mount Shasta &amp; the Ancient Redwoods · June 4–11 · interviewing for 2 remaining spots now</a><span class="ticker-star">✦</span><a href="#whats-coming" tabindex="-1">Coming in 2027 · SPARK Across the World, The SPARK Crystal Guide, mini field guides, and a new Kristin Wolf website</a><span class="ticker-star">✦</span><a href="https://kristinwolf2.substack.com/p/come-unity-village-newsletter" tabindex="-1">The January COME-Unity Village newsletter is up on Substack</a><span class="ticker-star">✦</span><a href="#private-shopping" tabindex="-1">Book private shopping on any open day</a><span class="ticker-star">✦</span></div>
   </div>
 </div>
 
@@ -772,7 +777,7 @@ footer {
       <h2 class="ny-title">Happy New Year</h2>
       <div class="ny-year">2027</div>
       <p class="ny-sub">Welcome to the New Earth</p>
-      <p class="ny-intro">It’s a new year, and we get to decide what we carry into it. Leave the old energy in 2026. Come get a reading for the year ahead, clear your field, or do both. My New Year sessions are $66 and $111 through January 31.</p>
+      <p class="ny-intro">It’s a new year, and we get to decide what we carry into it. Leave the old energy in 2026. Come get a reading for the year ahead, clear your field, or do both. My New Year sessions are on sale through January 31: one hour is $66, regularly $88, and two hours is $111, regularly $176.</p>
       <a href="#new-year-specials" class="btn btn-fill">See the New Year Sessions</a>
       <a href="#ancestry-healing" class="btn">Ancestral Healing · Jan 17</a>
     </div>
@@ -780,14 +785,16 @@ footer {
 
   <div class="ny-body">
     <h2 class="ny-h2" id="new-year-specials">Start 2027 Fresh</h2>
-    <p class="ny-lede">Three New Year sessions with Kristin, available through January 31.</p>
+    <p class="ny-lede">Three New Year sessions with Kristin, on sale through January 31.</p>
     <div class="ny-cards">
       <article class="ny-card" id="energy-tune-up">
         <!-- PICTURE 1: energy tune up -->
         <img src="https://raw.githubusercontent.com/kwolf0204-hub/Crystal-garden/main/2027_Energy_Reset.jpg" width="1024" height="1536" alt="Kristin giving an energy healing session with crystals">
         <div class="ny-card-text">
           <h3>2027 Energy Tune Up</h3>
-          <div class="ny-price">One hour · $66</div>
+          <p class="ny-sale-tag">New Year Special · Save $22</p>
+          <div class="ny-sale-price"><s aria-label="Regular price $88">$88</s> <strong>$66</strong> <span>one hour</span></div>
+          <p class="ny-sale-note">Regular price $88. Sale ends January 31.</p>
           <p>Release the energetic residue of 2026 and make space for 2027 with a personalized energy clearing and balancing session.</p>
           <a href="https://kristinwolf.as.me/?appointmentType=102017238" class="btn btn-fill">Book the Tune Up</a>
         </div>
@@ -797,7 +804,9 @@ footer {
         <img src="https://raw.githubusercontent.com/kwolf0204-hub/Crystal-garden/main/E1B911E4-888B-4A41-ADCB-BA8E4BC44EFB.png" width="1024" height="1536" alt="Kristin giving a card reading by candlelight">
         <div class="ny-card-text">
           <h3>2027 Fresh Start Reading</h3>
-          <div class="ny-price">One hour · $66</div>
+          <p class="ny-sale-tag">New Year Special · Save $22</p>
+          <div class="ny-sale-price"><s aria-label="Regular price $88">$88</s> <strong>$66</strong> <span>one hour</span></div>
+          <p class="ny-sale-note">Regular price $88. Sale ends January 31.</p>
           <p>Explore the energies, opportunities and potential challenges of your year ahead with a personalized reading.</p>
           <a href="https://kristinwolf.as.me/?appointmentType=102017323" class="btn btn-fill">Book the Reading</a>
         </div>
@@ -807,7 +816,9 @@ footer {
         <img src="https://raw.githubusercontent.com/kwolf0204-hub/Crystal-garden/main/24C736FC-8F24-4160-B109-4C6EBF1C797C.png" width="1024" height="1536" alt="A card reading and an energy healing session with Kristin">
         <div class="ny-card-text">
           <h3>2027 Fresh Start: The Complete Experience</h3>
-          <div class="ny-price">Two hours · $111</div>
+          <p class="ny-sale-tag">New Year Special · Save $65</p>
+          <div class="ny-sale-price"><s aria-label="Regular price $176">$176</s> <strong>$111</strong> <span>two hours</span></div>
+          <p class="ny-sale-note">Regular price $176. Sale ends January 31.</p>
           <p>Your personalized yearly reading and an energy clearing and balancing session together, in two full hours.</p>
           <a href="https://kristinwolf.as.me/?appointmentType=102017395" class="btn btn-fill">Book Both</a>
         </div>
@@ -969,7 +980,7 @@ footer {
       <div class="month-card">
         <div class="month-num">Document Four</div>
         <h4>The Music Your Chart Makes</h4>
-        <p>If your placements are the instruments, this is the music they make together. Where energy flows naturally. Where creative friction produces something extraordinary. Your chart as one coherent living system.</p>
+        <p>If your placements are the instruments, this is the music they make together. Where energy flows naturally. Where creative friction makes something new. Your chart as one coherent living system.</p>
       </div>
       <div class="month-card">
         <div class="month-num">Document Five</div>
@@ -1504,11 +1515,11 @@ setInterval(function(){ showTestimonial((currentTestimonial+1) % 7); }, 5000);
     </div>
 
     <div style="margin-top:3rem;">
-      <div class="book-series-label">Adventures with Our Nana · Children's Book Series</div>
+      <div class="book-series-label">Adventures with Nana · Children's Book Series</div>
       <div class="book-card" style="margin-top:1rem;">
         <img loading="lazy" src="https://raw.githubusercontent.com/kwolf0204-hub/Crystal-garden/main/E2EBFDD3-C77B-4446-8792-ABCBF94AE87C.jpeg" alt="My Gigi Is a Dragonfly" class="book-cover">
         <div class="date">First Title Coming Soon · My Gigi Is a Dragonfly</div>
-        <h3>Adventures with Our Nana</h3>
+        <h3>Adventures with Nana</h3>
         <p>True adventures with Leila, Luca, and Nana — real outings that turn into stories about curiosity, connection, creativity, courage, and compassion. <em>My Gigi Is a Dragonfly</em> launches first, followed by <em>My Mom Is Better Than Your Mom — A Musical Adventure</em>. <em>Orion</em> and <em>The Coat of Many Colors</em> are both written and in the works, with dates to come.</p>
         <p style="font-family:'Cinzel',serif;font-size:0.7rem;letter-spacing:0.15em;color:var(--gold);text-transform:uppercase;">Coming Soon</p>
       </div>
